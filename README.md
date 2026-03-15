@@ -13,7 +13,6 @@ A simple To-Do List desktop application built using Java Swing
 - Java Swing
 - NetBeans IDE
 
-## Screenshots
 
 
 
